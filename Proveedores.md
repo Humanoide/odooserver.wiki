@@ -3,6 +3,7 @@
 /contabilidad/ventas/datos principales/proveedores/
 
 CREAR y GUARDAR
+
 Es importante
 * nombre
 * NIF
