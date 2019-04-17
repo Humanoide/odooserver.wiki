@@ -1,6 +1,6 @@
 /contabilidad/ventas/datos principales/clientes/
 
-CREAR
+CREAR y GUARDAR
 
 Es importante 
 * nombre
