@@ -1,7 +1,7 @@
 /contabilidad/compras/documentos/facturas de proveedor
 
-> CREAR
-> SELECCIONAR PROVEEDOR
-> AÑADIR PRODUCTOS
-> GUARDAR
-> VALIDAR
+   CREAR
+   SELECCIONAR PROVEEDOR
+   AÑADIR PRODUCTOS
+   GUARDAR
+   VALIDAR
