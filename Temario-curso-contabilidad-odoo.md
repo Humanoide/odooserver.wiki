@@ -1,4 +1,4 @@
-* Compañia
+## Compañia
 * Clientes
 * Proveedores
 * Categoría de producto
