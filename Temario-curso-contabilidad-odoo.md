@@ -1,3 +1,4 @@
+1. [Compañia](Compañia)
 1. [Clientes](Clientes)
 1. [Proveedores](Proveedores)
 1. [Categoría de producto](Categoría_producto)
