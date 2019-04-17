@@ -1,6 +1,6 @@
 
 
-/contabilidad/ventas/datos principales/proveedores/
+/contabilidad/compras/datos principales/proveedores/
 
 CREAR y GUARDAR
 
