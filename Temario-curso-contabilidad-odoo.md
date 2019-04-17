@@ -1,6 +1,6 @@
 1. [Clientes](Clientes)
 1. [Proveedores](Proveedores)
-1. [Categoría de producto](Categoría de producto)
+1. [Categoría_de_producto](Categoría de producto)
 1. [Producto](Producto)
 1. [Factura de venta](Factura de venta)
 1. [Factura de compra](Factura de compra)
