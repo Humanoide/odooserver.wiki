@@ -1,40 +1,45 @@
-* [Compañia](Compañia)
-* Clientes
-* Proveedores
-* Categoría de producto
-* Producto
-* Factura de venta
-* Factura de compra
-* Diarios
-* Cobro de factura
-* Pago de factura
-* Agrupar, filtrar
-* Adjuntar documentos
-* Asiento manual
-* Plan contable
-* Mayor
-* Balance de sumas y saldos
-* Balance de situación
-* Cuenta de PyG
-* Cierre y apertura de ejercicios
-* Renumeración de asientos
-* Bloqueo de fechas
-* Plazo de pago
-* Modo de pago
-* Efectos
-* Posiciones fiscales
-* Modelos AEAT
-* Norma 43
-* Recibos SEPA
-* Inmovilizado
-* Pivot y tableros
-* Proceso de compra
-* Proceso de venta
-* Rectificativas
-* Analítica
-* Multimoneda
-* Tarifas
-* Presupuesto de gestión
-* Importaciones con DUA
-* Leasing
-* Préstamos
+1. [Clientes](Clientes)
+1. [Proveedores](Proveedores)
+1. [Categoría de producto](Categoría de producto)
+1. [Producto](Producto)
+1. [Factura de venta](Factura de venta)
+1. [Factura de compra](Factura de compra)
+1. [Diarios](Diarios)
+1. [Cobro de factura](Cobro de factura)
+1. [Pago de factura](Pago de factura)
+1. [Agrupar, filtrar](Agrupar, filtrar)
+1. [Adjuntar documentos](Adjuntar documentos)
+1. [Asiento manual](Asiento manual)
+1. [Plan contable](Plan contable)
+1. [Mayor](Mayor)
+1. [Balance de sumas y saldos](Balance de sumas y saldos)
+1. [Balance de situación](Balance de situación)
+1. [Cuenta de PyG](Cuenta de PyG)
+1. [Cierre y apertura de ejercicios](Cierre y apertura de ejercicios)
+1. [Renumeración de asientos](Renumeración de asientos)
+1. [Bloqueo de fechas](Bloqueo de fechas)
+1. [Plazo de pago](Plazo de pago)
+1. [Modo de pago](Modo de pago)
+1. [Efectos](Efectos)
+1. [Posiciones fiscales](Posiciones fiscales)
+1. [Modelos AEAT](Modelos AEAT)
+1. [Norma 43](Norma 43)
+1. [Recibos SEPA](Recibos SEPA)
+1. [Inmovilizado](Inmovilizado)
+1. [Pivot y tableros](Pivot y tableros)
+1. [Proceso de compra](Proceso de compra)
+1. [Proceso de venta](Proceso de venta)
+1. [Rectificativas](Rectificativas)
+1. [Analítica](Analítica)
+1. [Multimoneda](Multimoneda)
+1. [Tarifas](Tarifas)
+1. [Presupuesto de gestión](Presupuesto de gestión)
+1. [Importaciones con DUA](Importaciones con DUA)
+1. [Leasing](Leasing)
+1. [Préstamos](Préstamos)
+1. [Presupuestos](Presupuestos)
+1. [Tarifas](Tarifas)
+1. [Albaranes de entrada](Albaranes de entrada)
+1. [Albaranes de salida](Albaranes de salida)
+1. [Valoración de stock](Valoración de stock)
+
