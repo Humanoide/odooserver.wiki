@@ -1,0 +1,5 @@
+/contabilidad/asesor/generar asientos/efectos
+
+`EN ODOO NO EXISTEN EFECTOS`
+
+`LO QUE VEMOS COMO EFECTOS SON LINEAS DE ASIENTO CONTABLE`
