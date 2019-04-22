@@ -15,4 +15,4 @@ Hacemos un pedido a proveedor
 
 `VALIDAMOS EL ALBARÁN`
 
-`EMITIMOS LA FACTURA`
+`REGISTRAMOS LA FACTURA`
