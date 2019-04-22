@@ -1,4 +1,4 @@
-/contabilidad/ventas/documentos/facturas de cliente
+/contabilidad/compras/documentos/facturas de proveedor
 
 `REGISTRAR PAGO`
 `SELECCIONAMOS BANCO`
@@ -6,7 +6,7 @@
 
 También
 
-/contabilidad/ventas/documentos/pagos
+/contabilidad/compras/documentos/pagos
 CREAR
 
 También 
