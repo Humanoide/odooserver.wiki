@@ -12,6 +12,8 @@ Nunca se crean cuentas para estos casos:
 * iva
 * productos
 
+
+
 Se suelen crear para
 * bancos
 * gastos
