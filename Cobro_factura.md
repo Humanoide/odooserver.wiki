@@ -5,6 +5,7 @@
 `SELECCIONAMOS FECHA DE PAGO`
 
 También
+
 /contabilidad/ventas/documentos/pagos
 CREAR
 
