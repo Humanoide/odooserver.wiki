@@ -1,0 +1,7 @@
+/contabilidad/tablero
+
+`ELEGIMOS BANCO`
+
+`IMPORTAR EXTRACTO`
+
+`CONCILIAR`
