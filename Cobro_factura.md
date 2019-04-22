@@ -7,10 +7,11 @@
 También
 
 /contabilidad/ventas/documentos/pagos
-CREAR
+
+`CREAR`
 
 También 
 
-norma 43
+`norma 43`
 
 
