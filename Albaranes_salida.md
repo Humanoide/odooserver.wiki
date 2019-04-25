@@ -1,0 +1,1 @@
+Los albaranes se pueden consultar en la aplicación inventario
