@@ -38,8 +38,6 @@
 1. [Importaciones con DUA](Importaciones_DUA)
 1. [Leasing](Leasing)
 1. [Préstamos](Préstamos)
-1. [Presupuestos](Presupuestos)
-1. [Tarifas](Tarifas)
 1. [Albaranes de entrada](Albaranes_entrada)
 1. [Albaranes de salida](Albaranes_salida)
 1. [Valoración de stock](Valoración_stock)
