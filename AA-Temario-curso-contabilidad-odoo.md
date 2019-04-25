@@ -41,3 +41,6 @@
 1. [Albaranes de entrada](Albaranes_entrada)
 1. [Albaranes de salida](Albaranes_salida)
 1. [Valoración de stock](Valoración_stock)
+1. [Ejercicio 1](Ejercicio_1)
+1. [Ejercicio 2](Ejercicio_2)
+
