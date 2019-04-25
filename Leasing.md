@@ -1,0 +1,1 @@
+Se puede utilizar la aplicación `loan `si el leasing es de interes fijo
