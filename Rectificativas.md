@@ -1,3 +1,3 @@
-# Se puede hacer de varias maneras:
+Se puede hacer de varias maneras:
 
-Vamos a la fa
+1. Vamos a la facura que queremos abonar y pulsamos el bonton `EMITIR RECTIFICATIVA`
